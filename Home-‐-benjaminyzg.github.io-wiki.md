@@ -6,6 +6,8 @@ This was created with the purpose of learning how to use github, html and for so
 No commercial values was ever create during his process.
 
 ### Description 
+This was intended to be a platform for self-learning, while I took quite some time off to do my own self-learning.
+I was self-taughts to learn on the platform on GITHUB; React; HTML and GitHub Action - not so much of with the intention of getting a software engineering job; but more of a personal platform for me to get some hand-on practice with Continuous Integration and Continuous Development (CI/CD) with GitHub Action.
 
 ### Technologies Stack
 - React + HTML + Node.js + JSX
@@ -18,6 +20,6 @@ No commercial values was ever create during his process.
 ### Conclusion
 - the initial content from the index.html has been fully translate into react on router
 - I've also manage to implement SSH verification that is recognize on the change history
-- 
+- You're encourage to look at my github for more information.
 
 ### Remark
