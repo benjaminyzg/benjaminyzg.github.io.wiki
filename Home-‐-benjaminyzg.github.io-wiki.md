@@ -14,8 +14,10 @@ No commercial values was ever create during his process.
 - learning how to pull/push/commit a change from VS Code into GitHub
 - Configure and implement SSH Key authentication between VS Code -> GitHub
 - Roll out + implement React on Router on JSX for software maintainability
-- 
 
 ### Conclusion
+- the initial content from the index.html has been fully translate into react on router
+- I've also manage to implement SSH verification that is recognize on the change history
+- 
 
 ### Remark
