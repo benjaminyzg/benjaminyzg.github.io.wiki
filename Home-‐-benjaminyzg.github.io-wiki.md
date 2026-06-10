@@ -11,6 +11,7 @@ I was self-taughts to learn on the platform on GITHUB; React; HTML and GitHub Ac
 
 ### Technologies Stack
 - React + HTML + Node.js + JSX
+- Confluence; VS Code; GitHub
 
 ### Learning Outcome
 - learning how to pull/push/commit a change from VS Code into GitHub
