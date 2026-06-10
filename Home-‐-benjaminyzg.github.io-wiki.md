@@ -8,9 +8,13 @@ No commercial values was ever create during his process.
 ### Description 
 
 ### Technologies Stack
+- React + HTML + Node.js + JSX
 
 ### Learning Outcome
-- React + HTML + Node.js + JSX
+- learning how to pull/push/commit a change from VS Code into GitHub
+- Configure and implement SSH Key authentication between VS Code -> GitHub
+- Roll out + implement React on Router on JSX for software maintainability
+- 
 
 ### Conclusion
 
