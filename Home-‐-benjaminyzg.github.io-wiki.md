@@ -8,6 +8,7 @@ This wiki page denote some of the challenges that were involved in the building 
 ### Technologies Stack
 
 ### Learning Outcome
+- React + HTML + Node.js + JSX
 
 ### Conclusion
 
