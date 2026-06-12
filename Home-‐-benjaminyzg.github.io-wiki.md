@@ -12,11 +12,14 @@ I was self-taughts to learn on the platform on GITHUB; React; HTML and GitHub Ac
 ### Technologies Stack
 - React + HTML + Node.js + JSX
 - Confluence; VS Code; GitHub
+- Assisted with Google Gemini
 
 ### Learning Outcome
 - learning how to pull/push/commit a change from VS Code into GitHub
 - Configure and implement SSH Key authentication between VS Code -> GitHub
 - Roll out + implement React on Router on JSX for software maintainability
+- The primary objective and intention of deploying this profile.github.io is to make use of this platform as a learning platform to learn about HTML, GitHub; React; CSS; JSX together with the help of Google Gemini. 
+- This is not an intended promotional for marketing of web development services, but to establish the level of complexity involved when using commercially available - open source platform
 
 ### Conclusion
 - the initial content from the index.html has been fully translate into react on router
