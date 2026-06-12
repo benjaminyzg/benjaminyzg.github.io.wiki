@@ -7,7 +7,7 @@ No commercial values was ever create during his process.
 
 ### Description 
 This was intended to be a platform for self-learning, while I took quite some time off to do my own self-learning.
-I was self-taughts to learn on the platform on GITHUB; React; HTML and GitHub Action - not so much of with the intention of getting a software engineering job; but more of a personal platform for me to get some hand-on practice with Continuous Integration and Continuous Development (CI/CD) with GitHub Action.
+I was self-taughts to learn on the platform on GitHub; React; HTML and GitHub Action - not so much of with the intention of getting a software engineering job; but more of a personal platform for me to get some hand-on practice with Continuous Integration and Continuous Development (CI/CD) with GitHub Action. Since, I wasn't satify with the aesthetics outcome of what I've develop and delivered on WIX. I've observed something that I've done on WordPress; but nothing come close to what I've seen with my own eye that was developed using CSS Tailwind + React, using my own hand-on practice + some trial & errors.
 
 ### Technologies Stack
 - React + HTML + Node.js + JSX
