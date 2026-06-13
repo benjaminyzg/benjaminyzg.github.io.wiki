@@ -17,3 +17,21 @@
 - Authored Whitepapers
 
 ## Reference & Testimonials
+
+## Getting Started Guide
+- standalone page to dependencies
+- environment setups
+- basic installation commands
+
+## Architecture & Core Principles
+- Outline Functions
+- Parameters
+- Data Models
+- Endpoints
+
+## Deployment Playbook
+- Document production build process
+- Environmental configurations
+- Continious delivery parameters
+
+
