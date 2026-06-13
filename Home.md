@@ -19,9 +19,9 @@
 ## Reference & Testimonials
 
 ## Getting Started Guide
-- standalone page to dependencies
-- environment setups
-- basic installation commands
+- Standalone Page to Dependencies
+- Environment Setups
+- Basic Installation Commands
 
 ## Architecture & Core Principles
 - Outline Functions
