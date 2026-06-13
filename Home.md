@@ -13,5 +13,7 @@ Welcome to the benjaminyzg.github.io wiki!
 ## Selected Projects & Open-Source Contributions
 
 ## Publication & Speaking Engagements
+- Meetups/Conference
+- Authored Whitepapers
 
 ## Reference & Testimonials
