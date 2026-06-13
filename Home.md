@@ -1,4 +1,4 @@
-Welcome to the benjaminyzg.github.io wiki!
+## Welcome to the benjaminyzg.github.io wiki!
 
 ## The InfoBox 
 - Professional Photo
