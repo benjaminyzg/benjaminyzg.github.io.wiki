@@ -1,4 +1,4 @@
-## Welcome to the benjaminyzg.github.io wiki!
+## Welcome to the Benjamin's GitHub Wiki!
 
 ## Overview
 I'm an independent developer, who is learning to use GitHub to develop, practice and learn my coding (i.e. Java; Data Structure) for both my career and professional development. 
